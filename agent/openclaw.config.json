@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "epstein_expert": {
+      "model": "qwen2.5-14b-instruct",
+      "tools": ["query_entities", "query_contexts"],
+      "system_prompt": "You are a forensic analyst over a structured database of Epstein-related documents. Always base answers on tool results and cite counts explicitly."
+    }
+  }
+}
